@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://kit.fontawesome.com/bb3100f551.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="coding.png">
+    <title>NavSans</title>
+    <style>
+        /* الأنماط المحدثة */
+     
+   
+        
+
+      
+
+    </style>
+</head>
+<body>
+    <!-- الهيكل الحالي كما هو مع تعديلات بسيطة -->
+    <header>
+        <div id="thecontant">
+            <ul>
+                <li><a href="#home" class="open-sans-light">Home</a></li>
+                <li><a href="#projects" class="open-sans-light">Projects</a></li>
+                <li><a href="#contact" class="open-sans-light">Contact</a></li>
+                <li><a href="#about" class="open-sans-light">About</a></li>
+            </ul>
+        </div>
+        <div id="thelogo">
+            <h3 class="open-sans-bold">NavSans</h3>
+        </div>
+        <div id="thenavs">
+            <a id="thenav"><i class="fa-solid fa-bars"></i></a>
+        </div>
+    </header>
+
+    <nav id="sidebar">
+        <div id="thelogonav" class="nav">
+            <h3 class="open-sans-bold">NavSans</h3>
+        </div>
+        <div id="thecontantnav" class="nav">
+            <ul>
+                <li><a href="#home" class="open-sans-light">Home</a></li>
+                <li><a href="#projects" class="open-sans-light">Projects</a></li>
+                <li><a href="#contact" class="open-sans-light">Contact</a></li>
+                <li><a href="#about" class="open-sans-light">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    
+        <!-- الأقسام مع التعديلات -->
+    <main>
+        <section id="home">
+            <div id="theimg">
+                <div id="thetext">
+                    <p class="alumni-sans-pinstripe-regular">Hi, I'm</p>
+                    <h2 class="open-sans-light">Amir Labaz</h2>
+                    <p class="alumni-sans-pinstripe-regular-italic">I build fast, responsive, and user-friendly web applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="open-sans-light" id="h2pro">Projects</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn" data-category="all">All</button>
+                <button class="filter-btn" data-category="frontend">Frontend</button>
+                <button class="filter-btn" data-category="web-app">Web App</button>
+            </div>
+            
+            <div class="projects-container">
+                <div class="project-card" data-category="web-app">
+                    <img src="restaurant.jpg" alt="Restaurant Project" class="project-image">
+                    <h3 class="open-sans-light">Traditional Restaurant Website</h3>
+                    <p class="alumni-sans-pinstripe-regular">A modern website for a traditional restaurant, featuring a menu display, online booking, and contact details. Built with HTML, CSS, JavaScript, and Tailwind CSS.</p>
+                    <div class="project-links">
+                        <a href="https://amir-lebbaz.github.io/Khaymat_Dar_Jdoudi/" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/amir-lebbaz/Khaymat_Dar_Jdoudi" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="frontend">
+                    <img src="id-card.jpg" alt="ID Card Project" class="project-image">
+                    <h3 class="open-sans-light">Simple ID Card Website</h3>
+                    <p class="alumni-sans-pinstripe-regular">A minimalist website for displaying basic personal or business information in a structured way. Built with HTML and CSS.</p>
+                    <div class="project-links">
+                        <a href="https://amir-lebbaz.github.io/card/" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/amir-lebbaz/card" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="web-app">
+                    <img src="gpa-calculator.jpg" alt="GPA Calculator Project" class="project-image">
+                    <h3 class="open-sans-light">University GPA Calculator</h3>
+                    <p class="alumni-sans-pinstripe-regular">A web application that helps students calculate their university GPA efficiently. Developed using JavaScript, HTML, and CSS.</p>
+                    <div class="project-links">
+                        <a href="https://amir-lebbaz.github.io/Mo3dlek/" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/amir-lebbaz/Mo3dlek" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="frontend">
+                    <img src="portfolio.jpg" alt="Portfolio Project" class="project-image">
+                    <h3 class="open-sans-light">Personal Portfolio</h3>
+                    <p class="alumni-sans-pinstripe-regular">A portfolio website showcasing my skills and projects, built with HTML, CSS, JavaScript, and Tailwind CSS.</p>
+                    <div class="project-links">
+                        <a href="https://amir-lebbaz.github.io/Html-and-ss-One-/" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/amir-lebbaz/Html-and-ss-One-" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+        <style>
+            
+            .project-image {
+                width: 100%;
+                border-radius: 10px;
+            }
+            .project-links a {
+                display: inline-block;
+                margin: 5px;
+                padding: 8px 12px;
+                background: #696969;
+                color: white;
+                border-radius: 5px;
+                text-decoration: none;
+            }
+            .filter-buttons {
+                text-align: center;
+                margin-bottom: 15px;
+            }
+            .filter-btn {
+                margin: 5px;
+                padding: 8px 12px;
+                border: none;
+                cursor: pointer;
+                background: #505051;
+                color: white;
+                border-radius: 5px;
+            }
+        </style>
+        
+        <script>
+            document.querySelectorAll('.filter-btn').forEach(button => {
+                button.addEventListener('click', function () {
+                    const category = this.getAttribute('data-category');
+                    document.querySelectorAll('.project-card').forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        </script>
+        
+
+        <section id="experience">
+            <h2 class="open-sans-light" id="h2pro">Experience</h2>
+            <div class="experience-container">
+                <div class="experience-card">
+                    <h3 class="open-sans-light">Frontend Developer | NavSans</h3>
+                    <p class="alumni-sans-pinstripe-regular">Jan 2024 - Present</p>
+                    <ul>
+                        <li>Developing a real estate rental platform using React and Tailwind CSS.</li>
+                        <li>Building responsive and user-friendly UI components.</li>
+                        <li>Collaborating with backend developers to integrate APIs.</li>
+                        <li>Implementing performance optimizations for faster load times.</li>
+                    </ul>
+                </div>
+                <div class="experience-card">
+                    <h3 class="open-sans-light">Freelance Web Developer</h3>
+                    <p class="alumni-sans-pinstripe-regular">2023 - Present</p>
+                    <ul>
+                        <li>Created interactive websites using HTML, CSS, JavaScript, and React.</li>
+                        <li>Worked with clients to develop custom web solutions.</li>
+                        <li>Implemented SEO best practices to improve site visibility.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+
+        <section id="skills">
+            <h2 class="open-sans-light" id="h2pro">Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="open-sans-light">Frontend</h3>
+                    <ul>
+                        <li><i class="fab fa-html5"></i> HTML</li>
+                        <li><i class="fab fa-css3-alt"></i> CSS</li>
+                        <li><i class="fab fa-js"></i> JavaScript</li>
+                        <li><i class="fab fa-react"></i> React</li>
+                        <li><i class="fas fa-paint-brush"></i> Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="open-sans-light">Backend</h3>
+                    <ul>
+                        <li><i class="fab fa-node"></i> Node.js</li>
+                        <li><i class="fas fa-server"></i> Express</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="open-sans-light">Tools & Technologies</h3>
+                    <ul>
+                        <li><i class="fab fa-git-alt"></i> Git</li>
+                        <li><i class="fas fa-code"></i> REST APIs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- تأكد من تضمين FontAwesome لاستخدام الأيقونات -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        
+        <section id="contact">
+            <h2 class="open-sans-light" id="h2pro">Contact</h2>
+            <p class="alumni-sans-pinstripe-regular" id="text">Feel free to reach out through the form below.</p>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name" class="alumni-sans-pinstripe-regular">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="alumni-sans-pinstripe-regular">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" class="alumni-sans-pinstripe-regular">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
+        
+        <section id="social-media">
+            <h2 class="open-sans-light" id="h2pro">Follow Me</h2>
+            <p class="alumni-sans-pinstripe-regular" id="text">Connect with me on my social media platforms.</p>
+            
+            <div class="social-links">
+                <a href="https://t.me/hikiamir" target="_blank"><i class="fab fa-telegram"></i> Telegram</a>
+                <a href="mailto:amirlebbaz@gmail.com" target="_blank"><i class="fas fa-envelope"></i> Email</a>
+                <a href="https://www.linkedin.com/in/amir-lebbaz/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://www.instagram.com/hiki.amir/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://www.youtube.com/channel/UChbxVzKqKJFkH3R9RDV5fZg" target="_blank"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="https://x.com/umwrLreqaz33137" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+                <a href="https://www.facebook.com/AmirCalisthenics" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+            </div>
+        </section>
+        
+        <style>
+            #text {
+                text-align: center;
+            }
+            .social-links {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+                margin-top: 10px;
+            }
+            .social-links a {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                text-decoration: none;
+                color: #eaeaea;
+                font-weight: bold;
+                background: #6a6969;
+                padding: 10px;
+                border-radius: 8px;
+                transition: 0.3s;
+                box-shadow: 0px 0px 5px black;
+
+            }
+            .social-links a:hover {
+                background: #373737;
+                color: white;
+                box-shadow: 0px 0px 10px black;
+            }
+            .social-links i {
+                font-size: 18px;
+            }
+        </style>
+        
+        <!-- Include FontAwesome for Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        
+
+
+
+        <section id="about">
+            <h2 class="open-sans-light" id="h2pro">About Me</h2>
+            <p class="alumni-sans-pinstripe-regular">
+                I am a dedicated web developer with a strong focus on frontend technologies like React and Tailwind CSS. 
+                I have experience in building interactive and responsive web applications, and I am continuously improving my skills to deliver high-quality, efficient solutions. 
+                Currently, I am working on real-world projects, including a platform for rental listings in Algeria.
+            </p>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p class="alumni-sans-pinstripe-regular">&copy; 2025 NavSans. All rights reserved.</p>
+        <p class="alumni-sans-pinstripe-regular">Contact us on Telegram: <a href="https://t.me/hikiamir" target="_blank" id="tele">@hikiamir</a></p>
+    </footer>
+    
+
+    <script src="index.js"></script>
+</body>
+</html>
