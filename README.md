@@ -1,5 +1,8 @@
 # Navsans — Personal Portfolio Template
 
+![معاينة navsans-portfolio-template](./screenshots/preview.png)
+
+
 قالب موقع تعريفي شخصي (Portfolio) بتصميم عصري وأقسام متجاوبة لعرض المهارات، المشاريع، ومعلومات التواصل.
 
 ## المميزات
